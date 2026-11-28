@@ -2,21 +2,21 @@
   "Releases": [
     {
       "Id": "TimingShow",
-      "Version": "1.9.4.13",
+      "Version": "1.9.4.14",
       "GameVersion": "*",
-      "DownloadUrl": "https://github.com/SleepingCui/ts_ci/releases/download/1.9.4.13/TimingShow.UMM.zip",
+      "DownloadUrl": "https://github.com/SleepingCui/ts_ci/releases/download/1.9.4.14/TimingShow.UMM.zip",
       "Changes": "",
-      "Sha256": "EB17586EB6EA94EDA879B30C14961705E87F11B56E4C6F30EF280AEC6FA6C5FF",
-      "Size": 14588903
+      "Sha256": "C5C0C56D2E09EF9EE6E0BFEE58265787A52F3B6C68F7A1A009C1868602CA1B4C",
+      "Size": 14589258
     },
     {
       "Id": "TimingShow.Melon",
-      "Version": "1.9.4.13",
+      "Version": "1.9.4.14",
       "GameVersion": "*",
-      "DownloadUrl": "https://github.com/SleepingCui/ts_ci/releases/download/1.9.4.13/TimingShow.Melon.zip",
+      "DownloadUrl": "https://github.com/SleepingCui/ts_ci/releases/download/1.9.4.14/TimingShow.Melon.zip",
       "Changes": "",
-      "Sha256": "AC3AB61EBF61AE50C809D12FA9C59D9607AB93BE614DB1106CE9D834892B49A9",
-      "Size": 14603867
+      "Sha256": "F09E8F64106C1F4DFCC95A596F06B5094CBC60BF6927A5C98ED42ECAE86A3EBD",
+      "Size": 14604223
     }
   ]
 }
